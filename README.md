@@ -82,9 +82,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   14 hrs 39 mins        ████████████████████▓░░░░   82.26 %
-Other        1 hr 53 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.58 %
-Markdown     1 hr 16 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.16 %
+TypeScript   20 hrs 51 mins        ██████████████████████▒░░   89.61 %
+Markdown     1 hr 16 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.49 %
+Other        1 hr 4 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 %
+Bash         4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
 ```
 
 <!--END_SECTION:waka-->
