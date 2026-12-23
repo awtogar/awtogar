@@ -82,8 +82,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other        4 hrs 44 mins         ████████████████████████░   96.49 %
-TypeScript   10 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 %
+Other        3 hrs 25 mins         ███████████████████████▓░   95.19 %
+TypeScript   10 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.81 %
 ```
 
 <!--END_SECTION:waka-->
